@@ -2,8 +2,6 @@
 
 Platformă de evaluare pentru programatori juniori. Studentul își măsoară nivelul pe categorii prin teste grilă și avansează de la Junior la Middle și Senior. Mentorul întreține categoriile și întrebările, aprobă propunerile studenților și generează întrebări noi cu AI.
 
-Aplicație live: https://skill-path-trenul.vercel.app
-
 ## My contribution (Ioana Nițan)
 
 Built during my Full-Stack Developer internship at Concentrix (Jul–Sep 2026), in a 3-developer Agile team. I owned the **mentor side** of the platform and authored 18 of the team's 53 merged PRs:
